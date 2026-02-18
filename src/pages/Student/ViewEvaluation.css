@@ -1,0 +1,42 @@
+.evaluation-wrapper {
+  padding: 40px;
+}
+
+.evaluation-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.score-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.score-card {
+  background: #f4f8fb;
+  padding: 20px;
+  border-radius: 10px;
+  width: 180px;
+}
+
+.progress-bar {
+  background: #ddd;
+  height: 8px;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+.progress {
+  height: 8px;
+  background: #1cc88a;
+  border-radius: 10px;
+}
+
+.feedback {
+  margin: 15px 0;
+  font-weight: 500;
+}

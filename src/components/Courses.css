@@ -1,0 +1,87 @@
+.courses-section {
+  padding: 70px 80px;
+  background: #f4f8fb;
+}
+
+.courses-heading {
+  font-size: 32px;
+  margin-bottom: 40px;
+  text-align: center;
+  color: #1a2b4c;
+}
+
+.courses-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* Card */
+.course-card {
+  background: linear-gradient(135deg, #0f7dbb, #1b9ed9);
+  padding: 35px 40px;
+  border-radius: 15px;
+  text-decoration: none;
+  color: white;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Left red accent */
+.course-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 15%;
+  height: 70%;
+  width: 6px;
+  background: #c8102e;
+  border-radius: 5px;
+}
+
+.course-content h3 {
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.course-content span {
+  font-weight: 400;
+  opacity: 0.9;
+}
+
+.apply-text {
+  margin-top: 12px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.arrow {
+  transition: transform 0.3s ease;
+}
+
+/* Hover Effects */
+.course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+  background: linear-gradient(135deg, #1565c0, #2196f3);
+}
+
+.course-card:hover .arrow {
+  transform: translateX(5px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .courses-section {
+    padding: 50px 30px;
+  }
+
+  .course-content h3 {
+    font-size: 20px;
+  }
+
+  .apply-text {
+    font-size: 16px;
+  }
+}

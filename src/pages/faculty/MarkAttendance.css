@@ -1,0 +1,171 @@
+.attendance-wrapper {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.05);
+}
+
+.attendance-wrapper h2 {
+  margin-bottom: 25px;
+  font-size: 24px;
+  color: #1a2b4c;
+}
+
+/* Top Controls */
+.attendance-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.attendance-controls select,
+.attendance-controls input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  min-width: 160px;
+}
+
+/* Search & Buttons */
+.attendance-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.attendance-actions input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 250px;
+}
+
+.mark-all-btn {
+  padding: 8px 15px;
+  background: #778679;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.mark-all-btn:hover {
+  background: #5f6c61;
+}
+
+/* Table */
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 25px;
+}
+
+.attendance-table th,
+.attendance-table td {
+  border: 1px solid #e0e0e0;
+  padding: 12px;
+  text-align: center;
+}
+
+.attendance-table th {
+  background: #f4f8fb;
+  font-weight: 600;
+}
+
+/* Status Buttons */
+.present-btn {
+  background: #4caf50;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.present-btn:hover {
+  background: #3e8e41;
+}
+
+.absent-btn {
+  background: #f44336;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.absent-btn:hover {
+  background: #d32f2f;
+}
+
+/* Save Button */
+.save-btn {
+  padding: 10px 20px;
+  background: #0f7dbb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.save-btn:hover {
+  background: #0c6394;
+}
+
+.success-msg {
+  margin-top: 15px;
+  color: green;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .attendance-actions {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+
+  .attendance-controls {
+    flex-direction: column;
+  }
+}
+.bulk-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.mark-present-btn {
+  padding: 8px 15px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.mark-present-btn:hover {
+  background: #3e8e41;
+}
+
+.mark-absent-btn {
+  padding: 8px 15px;
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.mark-absent-btn:hover {
+  background: #d32f2f;
+}

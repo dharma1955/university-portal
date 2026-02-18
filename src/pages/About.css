@@ -1,0 +1,80 @@
+.about-banner {
+  height: 70vh;
+  background: linear-gradient(rgba(170, 150, 150, 0.5), rgba(0,0,0,0.5)),
+              url("/banner.png") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-banner h1 {
+  color: white;
+  font-size: 40px;
+}
+
+.about-description {
+  padding: 60px 100px;
+  font-size: 20px;
+  line-height: 1.8;
+  text-align: center;
+  background-color: antiquewhite;
+}
+
+/* Vision */
+.vision-section {
+  padding: 60px 100px;
+  background: #aeab8f;
+  text-align: center;
+}
+
+.vision-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.vision-card {
+  background: #507998;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(230, 222, 222, 0.404);
+  transition: 0.3s;
+}
+
+.vision-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Organogram */
+.organogram-section {
+  padding: 60px;
+  text-align: center;
+}
+
+.organogram-section img {
+  max-width: 100%;
+}
+
+/* Leadership */
+.leadership-section {
+  padding: 60px 100px;
+  background: #f4f8fb;
+  text-align: center;
+}
+
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.leader-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.leader-card h3 {
+  margin-top: 15px;
+}
